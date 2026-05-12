@@ -1,0 +1,6 @@
+feature,q1,q3,iqr,lower_bound,upper_bound,outlier_count
+age,48.0,62.0,14.0,27.0,83.0,0
+resting_blood_pressure,120.0,140.0,20.0,90.0,170.0,6
+serum_cholesterol_mg_per_dl,213.75,281.25,67.5,112.5,382.5,2
+max_heart_rate_achieved,132.0,166.25,34.25,80.625,217.625,0
+oldpeak_eq_st_depression,0.0,1.6,1.6,-2.4000000000000004,4.0,4

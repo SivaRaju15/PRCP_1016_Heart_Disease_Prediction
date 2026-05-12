@@ -1,0 +1,12 @@
+patient_id,heart_disease_present,age,resting_blood_pressure,serum_cholesterol_mg_per_dl,max_heart_rate_achieved,oldpeak_eq_st_depression,outlier_reason
+oyt4ek,0,59,178,270,145,4.2,"resting_blood_pressure, oldpeak_eq_st_depression"
+0n5fu0,0,64,180,325,154,0.0,resting_blood_pressure
+yx0q6k,0,65,140,417,157,0.8,serum_cholesterol_mg_per_dl
+rv6siv,0,67,115,564,160,1.6,serum_cholesterol_mg_per_dl
+qwj1yf,0,52,172,199,162,0.5,resting_blood_pressure
+4v0q7o,1,66,178,228,165,1.0,resting_blood_pressure
+6r9x2j,1,51,140,298,122,4.2,oldpeak_eq_st_depression
+sqddbc,1,68,180,274,150,1.6,resting_blood_pressure
+noxsnw,1,55,140,217,111,5.6,oldpeak_eq_st_depression
+usnkhx,1,62,160,164,145,6.2,oldpeak_eq_st_depression
+2s2b1f,1,55,180,327,117,3.4,resting_blood_pressure
